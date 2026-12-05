@@ -1,0 +1,7 @@
+See ATTRIBUTION-AND-LICENSES.md for full attribution.
+CC BY-SA 2.1 JP: https://creativecommons.org/licenses/by-sa/2.1/jp/legalcode
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/legalcode
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Apache 2.0: https://www.apache.org/licenses/LICENSE-2.0
+MIT: https://opensource.org/licenses/MIT
